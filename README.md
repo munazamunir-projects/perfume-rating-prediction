@@ -122,16 +122,6 @@ The full discussion is in the report (`Group2_PerfumeRating_Report.pdf`).
 
 ---
 
-## AI assistance disclosure
-
-EDIT THIS SECTION BEFORE SUBMITTING and keep only the sentences that are true for your group:
-
-- The report was written entirely by the group members, without any AI writing or rewriting tool.
-- AI tools were not used for the code.
-- (If used) An AI assistant was used for <what exactly> in <which part>. All members understand and can explain the code.
-
----
-
 ## References
 
 - Fragrantica Fragrance Dataset (Kaggle), `olgagmiufana1`: https://www.kaggle.com/datasets/olgagmiufana1/fragrantica-com-fragrance-dataset?select=fra_cleaned.csv
