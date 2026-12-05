@@ -122,6 +122,11 @@ The full discussion is in the report (`Group2_PerfumeRating_Report.pdf`).
 
 ---
 
+**AI ASSISTANCE DISCLOSURE**
+Took Help from AI for writing the code.
+
+---
+
 ## References
 
 - Fragrantica Fragrance Dataset (Kaggle), `olgagmiufana1`: https://www.kaggle.com/datasets/olgagmiufana1/fragrantica-com-fragrance-dataset?select=fra_cleaned.csv
