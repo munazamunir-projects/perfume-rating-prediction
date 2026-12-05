@@ -2,7 +2,7 @@
 
 **The University of Lahore | Artificial Intelligence | Group Project (Category A: Machine Learning)**
 Instructors: Asif Ahsan, M. Ahsan Shakeel
-Group No: **<2>**
+Group No: **2**
 
 Can we predict whether a perfume will be rated **High (4.0 or more)** from its scent notes, main accords, gender, country and launch year? And can we recommend perfumes that smell similar to one a user already loves? This project answers both questions with classical machine learning and ends with an interactive demo.
 
@@ -30,10 +30,10 @@ Can we predict whether a perfume will be rated **High (4.0 or more)** from its s
 ## Dataset
 
 - **Fragrantica Fragrance Dataset** (Kaggle), author `olgagmiufana1`, file `fra_cleaned.csv`.
-- Link: <https://www.kaggle.com/datasets/olgagmiufana1/fragrantica-com-fragrance-dataset?select=fra_cleaned.csv>
+- Link: https://www.kaggle.com/datasets/olgagmiufana1/fragrantica-com-fragrance-dataset?select=fra_cleaned.csv
 - 24,063 perfumes, 18 columns, every perfume has at least 26 user ratings.
 - The file uses `;` as separator and `latin1` encoding, and the rating uses a decimal comma (for example `4,26`).
-- The dataset is included in this repository at `data/fra_cleaned.csv`.
+- The dataset is included in this repository as `fra_cleaned.csv` (in the main folder).
 
 **Target:** `high_rating` = 1 if rating ≥ 4.0, else 0 (Not High 12,794 = 53.2%, High 11,269 = 46.8%).
 
@@ -66,22 +66,19 @@ Can we predict whether a perfume will be rated **High (4.0 or more)** from its s
 ## Repository structure
 
 ```
-perfume-ai-project/
+perfume-rating-prediction/
 ├── README.md
-├── data/
-│   └── fra_cleaned.csv
-├── notebooks/
-│   ├── Perfume_AI_Project_FULL.ipynb              <- full project, run this one
-│   ├── 01_data_cleaning_eda_Aima_Asim.ipynb       (Part 1)
-│   ├── 02_features_models_Fakhra_Hassan.ipynb     (Part 2)
-│   ├── 03_evaluation_analysis_Munaza_Munir.ipynb  (Part 3)
-│   └── 04_recommender_demo_Yasha_Ashfaq.ipynb     (Part 4)
-├── report/      <- final report (PDF)
-├── slides/      <- viva slides
-└── figures/     <- charts and demo screenshots
+├── fra_cleaned.csv                              <- dataset
+├── AI_PROJECT_MunazaAimaFakhraYasha.ipynb       <- full project notebook, run this one
+├── Group2_PerfumeRating_Report.pdf              <- final report
+├── Group2_PerfumeRating_Slides.pptx             <- viva slides
+├── AimaAI_project/                              <- Part 1 (Aima Asim)
+├── FakhraAI_project/                            <- Part 2 (Fakhra Hassan)
+├── MunazaAI_project/                            <- Part 3 (Munaza Munir)
+└── YashaAI_project/                             <- Part 4 (Yasha Ashfaq)
 ```
 
-> The four part notebooks are sections of the full notebook. They use variables created in earlier parts, so they do not run on their own. **To run the project from start to finish, use `Perfume_AI_Project_FULL.ipynb`.**
+Each member's folder contains that member's own part of the project (notebook section, report section and slides). The four parts are sections of the full notebook. They use variables created in earlier parts, so they do not run on their own. **To run the project from start to finish, use `AI_PROJECT_MunazaAimaFakhraYasha.ipynb`.**
 
 ---
 
@@ -89,9 +86,9 @@ perfume-ai-project/
 
 ### Option 1: Google Colab (recommended)
 
-1. Open `notebooks/Perfume_AI_Project_FULL.ipynb` in Google Colab (`File → Open notebook → GitHub`, or upload the file).
-2. Run all cells in order (`Runtime → Run all`).
-3. When the upload window appears (Part 1), choose `data/fra_cleaned.csv`.
+1. Download `AI_PROJECT_MunazaAimaFakhraYasha.ipynb` and `fra_cleaned.csv` from this repository (or open the notebook in Colab with `File → Open notebook → GitHub`).
+2. Open the notebook in Google Colab and run all cells in order (`Runtime → Run all`).
+3. When the upload window appears (Part 1), choose `fra_cleaned.csv`.
 4. The last code cell shows the **Perfume Studio** demo.
 
 ### Option 2: Locally (Jupyter)
@@ -102,7 +99,7 @@ perfume-ai-project/
    ```
 2. The notebook uses the Colab upload function. In the setup cell, remove the line `from google.colab import files`, and replace the upload cell with:
    ```python
-   df = pd.read_csv("data/fra_cleaned.csv", sep=";", encoding="latin1")
+   df = pd.read_csv("fra_cleaned.csv", sep=";", encoding="latin1")
    ```
 3. Start Jupyter, open the full notebook and run all cells.
 
@@ -121,13 +118,22 @@ perfume-ai-project/
 - Privacy: the dataset contains public perfume information and average ratings only, not personal data about single users.
 - Misuse: a rating predictor could unfairly judge small or new brands, or be used to copy popular scents.
 
-The full discussion is in the report (`report/`).
+The full discussion is in the report (`Group2_PerfumeRating_Report.pdf`).
 
 ---
 
+## AI assistance disclosure
+
+EDIT THIS SECTION BEFORE SUBMITTING and keep only the sentences that are true for your group:
+
+- The report was written entirely by the group members, without any AI writing or rewriting tool.
+- AI tools were not used for the code.
+- (If used) An AI assistant was used for <what exactly> in <which part>. All members understand and can explain the code.
+
+---
 
 ## References
 
-- Fragrantica Fragrance Dataset (Kaggle), `olgagmiufana1`: <https://www.kaggle.com/datasets/olgagmiufana1/fragrantica-com-fragrance-dataset?select=fra_cleaned.csv>
+- Fragrantica Fragrance Dataset (Kaggle), `olgagmiufana1`: https://www.kaggle.com/datasets/olgagmiufana1/fragrantica-com-fragrance-dataset?select=fra_cleaned.csv
 - scikit-learn: Pedregosa et al., "Scikit-learn: Machine Learning in Python", JMLR 12, 2011.
 - pandas, NumPy, Matplotlib, Seaborn, ipywidgets, Google Colab (documentation).
